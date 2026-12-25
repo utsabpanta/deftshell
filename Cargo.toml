@@ -35,7 +35,7 @@ ratatui = "0.30"
 crossterm = "0.29"
 
 # Database
-rusqlite = { version = "0.32", features = ["bundled"] }
+rusqlite = { version = "0.44", features = ["bundled", "fallible_uint"] }
 
 # HTTP (AI providers)
 reqwest = { version = "0.12", features = ["json", "stream", "rustls-tls", "blocking"], default-features = false }
@@ -45,7 +45,7 @@ tokio-stream = "0.1"
 ring = "0.17"
 
 # Git
-git2 = { version = "0.21", features = ["vendored-openssl"] }
+git2 = { version = "0.22", features = ["vendored-openssl"] }
 
 # Shell
 shell-words = "1"
